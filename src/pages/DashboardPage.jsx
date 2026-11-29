@@ -139,7 +139,7 @@ function DashboardPage() {
                         />
                         <OrderListCard
                             title={t('dashboard.overdueList')}
-                            orders={summary.overdueOrderList}
+                            orders={summary.overdueOrdersList}
                             emptyText={t('dashboard.noOverdue')}
                             dateColumn="expected"
                         />

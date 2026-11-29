@@ -305,6 +305,15 @@ const ru = {
     'dashboard.noOverdue': 'Просроченных заказов нет.',
     'dashboard.expectedWas': 'Ожидалось',
     'dashboard.loadError': 'Не удалось загрузить сводку',
+
+    'error.UNAUTHORIZED': 'Неверный email или пароль',
+    'error.FORBIDDEN': 'Доступ запрещён',
+    'error.NOT_FOUND': 'Ресурс не найден',
+    'error.CONFLICT': 'Конфликт с текущим состоянием',
+    'error.INVALID_STATUS_TRANSITION': 'Недопустимый переход статуса',
+    'error.MALFORMED_REQUEST': 'Некорректный формат запроса',
+    'error.INVALID_ENUM_VALUE': 'Недопустимое значение поля',
+    'error.INVALID_PARAMETER': 'Некорректный параметр запроса',
 };
 
 export default ru;

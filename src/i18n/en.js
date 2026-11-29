@@ -305,6 +305,15 @@ const en = {
     'dashboard.noOverdue': 'No overdue orders.',
     'dashboard.expectedWas': 'Was expected',
     'dashboard.loadError': 'Failed to load the summary',
+
+    'error.UNAUTHORIZED': 'Invalid email or password',
+    'error.FORBIDDEN': 'Access denied',
+    'error.NOT_FOUND': 'Resource not found',
+    'error.CONFLICT': 'Conflict with current state',
+    'error.INVALID_STATUS_TRANSITION': 'Invalid status transition',
+    'error.MALFORMED_REQUEST': 'Request body is invalid',
+    'error.INVALID_ENUM_VALUE': 'Invalid field value',
+    'error.INVALID_PARAMETER': 'Invalid request parameter',
 };
 
 export default en;

@@ -3,6 +3,7 @@ import { Navigate, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSwitcher from '../components/LanguageSwitcher';
+import { getApiErrorMessage } from "../api/errorMessage.js";
 
 function LoginPage() {
     const { login, isAuthenticated } = useAuth();
@@ -55,7 +56,7 @@ function LoginPage() {
                 });
                 setErrors(fieldErrors);
             } else {
-                setServerError(data?.message || t('login.noConnection'));
+                setServerError(getApiErrorMessage(error, t, 'login.noConnection'));
             }
         } finally {
             setLoading(false);
